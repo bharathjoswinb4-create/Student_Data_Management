@@ -7,22 +7,7 @@ int main(void) {
     char ch, ex;
     stud_load(&head);
     while (1) {
-    	printf("\n+--------------------------------------+\n");
-printf("|                                      |\n");
-printf("|        STUDENT RECORD MENU           |\n");
-printf("|                                      |\n");
-printf("+--------------------------------------+\n");
-printf("|                                      |\n");
-printf("|        A/a : Add New Record          |\n");
-printf("|        D/d : Delete a Record         |\n");
-printf("|        S/s : Show the List           |\n");
-printf("|        M/m : Modify a Record         |\n");
-printf("|        V/v : Save                    |\n");
-printf("|        T/t : Sort the List           |\n");
-printf("|        E/e : Exit                    |\n");
-printf("|                                      |\n");
-printf("+--------------------------------------+\n");
-puts("Enter Your Choice:");
+        printf("\n**** STUDENT RECORD MENU ****\nA/a : Add New Record\nD/d : Delete a Record\nS/s : Show the List\nM/m : Modify a Record\nV/v : Save\nT/t : Sort the List\nE/e : Exit\nEnter Your Choice: ");
         if (scanf(" %c", &ch) != 1) break;
         ch = (char)toupper((unsigned char)ch);
         switch (ch) {
